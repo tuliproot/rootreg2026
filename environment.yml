@@ -1,0 +1,19 @@
+name: plant_ai
+
+channels:
+  - conda-forge
+  - bioconda
+
+dependencies:
+  - python=3.11
+  - scanpy
+  - anndata
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - jupyterlab
+  - leidenalg
+  - pip
+  - pip:
+      - python-dotenv
