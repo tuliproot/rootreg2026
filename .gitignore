@@ -1,23 +1,23 @@
-.DS_Store
-.vscode/
+# R / RStudio
 .Rhistory
 .RData
 .Rproj.user/
+*.Rproj
 
-data/raw/*
-data/processed/*
-!data/raw/keep.txt
-!data/processed/keep.txt
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
 
-outputs/figures/*
-outputs/tables/*
-!outputs/figures/keep.txt
-!outputs/tables/keep.txt
-
-*.rds
+# Large data and analysis outputs
+data/
 *.h5ad
-*.h5
 *.loom
-*.mtx
-*.csv.gz
-*.tsv.gz
+*.rds
+*.bam
+*.fastq.gz
+*.pdf
+*.png
+
+# OS / editor cruft
+.DS_Store
